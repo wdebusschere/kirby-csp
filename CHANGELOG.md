@@ -8,6 +8,10 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Kirby 6 support. No code changes were needed; the plugin is verified against
+  Kirby 6.0 and declares `^4.0 || ^5.0 || ^6.0` via `extra.kirby.compatible`.
+  Kirby 4 and 5 remain supported.
+- PHP 8.5 in the CI matrix.
 - `cacheSafe` option for sites using Kirby's pages cache: cached HTML stores a
   stable nonce placeholder (via `page.render:after`) and the real per-request
   nonce is injected into every response — cache hits included — through an
